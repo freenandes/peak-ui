@@ -70,6 +70,18 @@ export { default as NavItem } from './nav-item';
 export * from './nav-flyout';
 export { default as NavFlyout } from './nav-flyout';
 
+export * from './search-trigger';
+export { default as SearchTrigger } from './search-trigger';
+
+export * from './search-dialog';
+export { default as SearchDialog } from './search-dialog';
+
+export * from './shortcut-tile';
+export { default as ShortcutTile } from './shortcut-tile';
+
+export * from './shortcut-tiles';
+export { default as ShortcutTiles } from './shortcut-tiles';
+
 export * from './progress-bar';
 export { default as ProgressBar } from './progress-bar';
 
@@ -97,6 +109,12 @@ export { default as Tooltip } from './tooltip';
 
 export * from './code';
 
+export * from './kbd';
+export { default as Kbd } from './kbd';
+
+export * from './text-highlight';
+export { default as TextHighlight } from './text-highlight';
+
 export * from './status-icon';
 
 export * from './page-container';
@@ -105,3 +123,18 @@ export { default as PageContainer } from './page-container';
 export * from './empty-state';
 
 export * from './details-pane';
+
+export * from './page-header';
+export { default as PageHeader } from './page-header';
+
+export * from './state-indicator';
+export { default as StateIndicator } from './state-indicator';
+
+export * from './severity-icon';
+export { default as SeverityIcon } from './severity-icon';
+
+export * from './status-banner';
+export { default as StatusBanner } from './status-banner';
+
+export * from './status-card';
+export { default as StatusCard } from './status-card';
