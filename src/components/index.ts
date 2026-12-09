@@ -117,3 +117,6 @@ export { default as PageContainer } from './page-container';
 export * from './empty-state';
 
 export * from './details-pane';
+
+export * from './page-header';
+export { default as PageHeader } from './page-header';
